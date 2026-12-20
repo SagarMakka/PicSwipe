@@ -1,0 +1,86 @@
+PicSwipe 3.0
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=PicSwipe Local
+Signer #1 certificate SHA-256 digest: aeb5e46a179309412c54260fe2ff810483a25e3372cd72312123279aad4db72a
+Signer #1 certificate SHA-1 digest: b0e8dd6b6dc55a94ab92a40dba0bd22199b9f81b
+Signer #1 certificate MD5 digest: 628c3f121e6f2f663e845e71eeed9c83
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: e5dfc3b99b2a8731ae09f3e0047e70859c66642f125b5eeca11b58547efe485d
+Signer #1 public key SHA-1 digest: 2f65b28cbad6b92f437e23499ecd9cb21b3e9052
+Signer #1 public key MD5 digest: 768d65364b8cac25b2103e6ccdd7dc96
+PASS ZIP alignment
+b82c74ffc0036f7e3b559e6eb6bc1018443b841516176b4a89029ad81e9aa816  release/PicSwipe-3.0.apk
+package: name='in.picswipe.studio' versionCode='4' versionName='3.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+sdkVersion:'30'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.READ_EXTERNAL_STORAGE' maxSdkVersion='32'
+uses-permission: name='android.permission.READ_MEDIA_IMAGES'
+uses-permission: name='android.permission.READ_MEDIA_VISUAL_USER_SELECTED'
+uses-permission: name='android.permission.READ_MEDIA_VIDEO'
+uses-permission: name='android.permission.MANAGE_MEDIA'
+uses-permission: name='android.permission.MANAGE_EXTERNAL_STORAGE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_DATA_SYNC'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+application-label:'PicSwipe 3'
+launchable-activity: name='in.picswipe.studio.MainActivity'  label='' icon=''
+
+PASS: 72025 checks including 18000 randomized review steps
+PASS 20 file, preview and restore checks
+samples/Documents/Notes.docx  1 Welcome
+Document preview for testing.
+samples/Documents/Example.txt  1 This is a test file.
+samples/Documents/Sales.csv  1 [Item, Price]
+samples/Documents/Orders.xlsx Sheet 2 [Order 0, 0, 500, Delivery]
+samples/Documents/Budget.xls Budget 1 [Total, 1200, , , , , , , , , , ]
+
+Android 11 (API 30) x86_64 AOSP emulator, release APK, test storage permissions pre-granted.
+In-app instrumentation verified previews, navigation, swipe, undo, selection and processing.
+The test requested moveTaskToBack(true) after starting the batch and waited for completion.
+High Quality on two short synthetic H.264/AAC inputs, 209201 bytes each, produced
+two 135421-byte files. Each had 18 frames at 320x240, 1.5s video and 66 AAC packets.
+Audio packet payload hashes matched the sources. The MP4 audio duration reported by
+ffprobe changed from 1.500 to 1.509s. Both inputs had unrotated track matrices.
+Lossless used a fixture with 100008 bytes of artificial container padding.
+The decoded video and AAC payload hashes matched the reference after remux.
+Savings on these synthetic files are not predictions for real footage.
+Physical phones, OEM battery limits, large 4K files and rotated footage were not tested.
+
+OK media gallery
+OK authorized shared files
+OK Overview.pdf
+OK Overview.pdf page 2
+OK Orders.xlsx
+OK Orders.xlsx page 2
+OK Budget.xls
+OK Notes.docx
+OK Sales.csv
+OK Example.txt
+OK inline preview
+OK Excel filter
+OK PDF filter
+OK left swipe to document bin
+OK restore to original folder
+OK right swipe keep
+OK video list
+OK two originals
+LOSSLESS PASS 309209 to 210371 content://media/external_primary/video/media/23
+OK descending and multi-select
+OK ascending retains selection
+OK service started
+OK service finished
+OK original intact
+OK smaller output 0
+OK original intact
+OK smaller output 1
+VIDEO PASS
